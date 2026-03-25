@@ -36,6 +36,26 @@ Web-интерфейс (на базе Streamlit) задеплоен на пла�
 
 <img src="https://github.com/llsaf4ik/product_matching/blob/main/images/second_window.png?raw=true" width="800">
 
+## Структура проекта
+
+```text
+product_matching/
+├── images/                          # Изображения для README
+│
+├── notebooks/
+│   ├── 01_dataset_prep.ipynb        # Подготовка данных и графовое разбиение 
+│   ├── 02_sbert_train.ipynb         # Обучение Bi-Encoder (SBERT) 
+│   ├── 03_cross_bert_train.ipynb    # Обучение Cross-Encoder
+│   ├── 04_catboost_data_prep.ipynb  # Создание датасета для обучения CatBoost
+│   └── 05_catboost_train.ipynb      # Обучение CatBoost и подбор порогов «серой зоны»
+│
+├── README.md                        # Документация проекта
+├── app.py                           # Web-интерфейс на базе Streamlit
+├── download_files.py                # Скрипт для автоматической загрузки весов и БД
+├── pipeline.py                      # Классы пайплайна для инференса
+└── requirements.txt                 # Зависимости проекта
+```
+
 ## Бизнес-задача и Метрики
 
 В каталогах маркетплейсов независимые продавцы часто создают дублирующиеся карточки одного и того же товара с разным описанием, названием и атрибутами. Задача системы – находить такие дубликаты для их объединения. 
